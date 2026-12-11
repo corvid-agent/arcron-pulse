@@ -1,8 +1,8 @@
 {
-  "round": 70105307,
+  "round": 70117365,
   "keeper": 769891898,
   "genesis": "testnet-v1.0",
-  "t": "2026-12-11T07:16:23Z",
+  "t": "2026-12-11T15:42:12Z",
   "global_state_keys": [
     "ZnJvemVu",
     "bmV4dF91cGtlZXBfaWQ="
@@ -15,5 +15,5 @@
   "skipped": 1,
   "unfunded": 31,
   "on_schedule": 2,
-  "escrow_micro": 4307174
+  "escrow_micro": 4303174
 }
